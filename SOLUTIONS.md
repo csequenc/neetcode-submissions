@@ -1,0 +1,16 @@
+# C++ submission index
+
+- [anagram-groups · submission-0](Data%20Structures%20%26%20Algorithms/anagram-groups/submission-0.cpp)
+- [concatenation-of-array · submission-0](Data%20Structures%20%26%20Algorithms/concatenation-of-array/submission-0.cpp)
+- [design-hashmap · submission-0](Data%20Structures%20%26%20Algorithms/design-hashmap/submission-0.cpp)
+- [design-hashset · submission-0](Data%20Structures%20%26%20Algorithms/design-hashset/submission-0.cpp)
+- [duplicate-integer · submission-0](Data%20Structures%20%26%20Algorithms/duplicate-integer/submission-0.cpp)
+- [duplicate-integer · submission-1](Data%20Structures%20%26%20Algorithms/duplicate-integer/submission-1.cpp)
+- [is-anagram · submission-3](Data%20Structures%20%26%20Algorithms/is-anagram/submission-3.cpp)
+- [longest-common-prefix · submission-0](Data%20Structures%20%26%20Algorithms/longest-common-prefix/submission-0.cpp)
+- [longest-common-prefix · submission-1](Data%20Structures%20%26%20Algorithms/longest-common-prefix/submission-1.cpp)
+- [longest-common-prefix · submission-2](Data%20Structures%20%26%20Algorithms/longest-common-prefix/submission-2.cpp)
+- [majority-element · submission-0](Data%20Structures%20%26%20Algorithms/majority-element/submission-0.cpp)
+- [remove-element · submission-0](Data%20Structures%20%26%20Algorithms/remove-element/submission-0.cpp)
+- [sort-colors · submission-0](Data%20Structures%20%26%20Algorithms/sort-colors/submission-0.cpp)
+- [two-integer-sum · submission-0](Data%20Structures%20%26%20Algorithms/two-integer-sum/submission-0.cpp)
